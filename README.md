@@ -1,30 +1,40 @@
-# 👋 Hi, I'm VaibhavKumar
+# Vaibhavkumar H. Veer
 
-## 🚀 About Me
-I'm a Security Engineer passionate about designing, deploying, and architecting security tools for enterprises. My expertise lies in strengthening organizations' security posture through cutting-edge solutions and thorough reviews.
+### Senior Information Security Engineer
 
-## 🛡️ What I Do
-- **Security Tool Design & Deployment:** Experienced in enterprise-level deployments of endpoint security solutions, including Sentinel One, CrowdStrike, Malwarebytes, and Trend Micro products.
-- **SIEM & Firewall Expertise:** Hands-on experience with Splunk for security monitoring and analytics, firewall policy reviews, and implementing robust security architectures.
-- **Continuous Learning:** Tech-savvy and always eager to explore and master new security tools, products, and technologies.
+Information security engineer with **9+ years of experience** across security operations, endpoint protection, SIEM, incident response, and vulnerability management. I build and operate security controls that improve visibility, strengthen endpoint coverage, and help teams investigate and contain threats.
 
-## 🏆 Experience Highlights
-- Designed and deployed multiple endpoint security solutions for large organizations.
-- Reviewed and optimized firewall policies to enhance security posture.
-- Improved monitoring and alerting through Splunk integration.
+**Currently focused on:** enterprise EDR, detection engineering, Security Onion, Splunk, and practical security operations.
 
-## 📫 Connect with Me
-- [LinkedIn](https://in.linkedin.com/in/vaibhavkumarveer)
-- [Email](mailto:vaibhav.veer0@gmail.com) 
+## Highlights
 
-## 💡 Fun Fact
-When I'm not working on security tools, I love exploring new tech trends and sharing knowledge with the community.
+- Maintained **99%+ endpoint coverage** across corporate and production assets.
+- Tuned alert logic to reduce false positives by **50%**.
+- Delivered security operations and tool deployments for global enterprise environments.
+- Experience across gaming, telecommunications, manufacturing, and cloud services.
 
----
+## Areas of expertise
 
-*Always striving to learn, secure, and innovate!*
+`Splunk Enterprise Security` · `SentinelOne` · `CrowdStrike Falcon` · `Trend Micro` · `Security Onion` · `Cortex XSOAR` · `Proofpoint` · `Nexpose / Rapid7` · `Incident Response` · `Vulnerability Management` · `Firewall Analysis`
 
-<!---
-Vaibhavkumar173/Vaibhavkumar173 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## Experience
+
+- **Senior Information Security Engineer — Zynga Game Network India** · Jan 2025–Present
+- **Senior Security Engineer / Analyst — Rockstar Games** · Jul 2022–Dec 2024
+- **Lead Endpoint Security Administrator — Wipro** · Aug 2021–Jul 2022
+- **Senior Security Analyst — Tech Mahindra** · Feb 2020–Jul 2021
+- **Cloud Security Analyst — TCS** · Jan 2017–Jan 2020
+
+## Certifications & education
+
+**Certifications:** Splunk Power User · Trend Micro Certified Professional · ITIL V3
+
+**Education:** M.Sc. Information Security, Indira Gandhi National Open University
+
+## Find me online
+
+- [Portfolio website](https://vaibhavkumar-veer.github.io/Vaibhavkumar_veer/)
+- [LinkedIn](https://www.linkedin.com/in/vaibhavkumarveer/)
+- [Email](mailto:vaibhavkumar.veer@gmail.com)
+
+For detailed experience, skills, and education, visit the [portfolio](https://vaibhavkumar-veer.github.io/Vaibhavkumar_veer/).
