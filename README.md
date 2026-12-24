@@ -2,7 +2,7 @@
 
 ### Senior Information Security Engineer
 
-Information security engineer with **9+ years of experience** across security operations, endpoint protection, SIEM, incident response, and vulnerability management. I build and operate security controls that improve visibility, strengthen endpoint coverage, and help teams investigate and contain threats.
+Information security engineer with **10+ years of experience** across security operations, endpoint protection, SIEM, incident response, and vulnerability management. I build and operate security controls that improve visibility, strengthen endpoint coverage, and help teams investigate and contain threats.
 
 **Currently focused on:** enterprise EDR, detection engineering, Security Onion, Splunk, and practical security operations.
 
