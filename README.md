@@ -1,4 +1,4 @@
-# Vaibhavkumar H. Veer
+# Vaibhavkumar Veer
 
 ### Senior Information Security Engineer
 
